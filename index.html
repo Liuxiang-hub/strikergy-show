@@ -836,7 +836,7 @@ const cq=(y+vh-box.con[0])/vh;let cT=0;if(cq>.45&&!cf){cf=1;sfx('form',3000)}els
 /* 速度 */
 const sp=(y-box.spd[0])/(box.spd[1]-vh);if(sp>-.5&&sp<1.4){const k=cl((sp-.02)/.9),m=Math.round(k*420);hh.textContent=(m/60|0)+':'+String(m%60).padStart(2,'0');flip(k);steps.forEach((s,i)=>{const v=cl(k*4-i);s.style.setProperty('--p',v);s.classList.toggle('on',v>0||k*4>=i&&k>0)})}
 const st=still?0:time,sc=y/Math.max(1,R.scrollHeight-vh);
-if(G){const vis=y<box.top_[0]+box.top_[1]&&p>.62&&near<=0?0:1;const covered=(p>.62&&near<=0)||(y>box.spd[0]+(sky?0:vh*.2)&&cq<=0);if(covered&&sky&&!(p>.62&&near<=0)&&(D||wN||(sk2^=1)))sky(st,sc,.85,wW);if(!covered){const mrp=T>0&&T<1?Math.sin(T*3.14159):0,ib=still?0:(1-ss(.3,1,I));const warp=still?0:Math.min(1.4,ib*1.3+wv*.8+mrp*.22+ss(.05,.5,e)*.5);flow+=dt*(.012+warp*.5);
+if(G){const vis=y<box.top_[0]+box.top_[1]&&p>.62&&near<=0?0:1;const covered=(p>.62&&near<=0)||(y>box.spd[0]+(sky?0:vh*.2)&&cq<=0);if(covered&&sky&&!(p>.62&&near<=0)&&(D||wN||(sk2^=1)))sky(st,sc,.85,wW);if(!covered){const mrp=T>0&&T<1?Math.sin(T*3.14159):0,ib=still?0:dz>=0?ss(.25,1.1,dz)*(1-ss(2.1,3.9,dz)):(1-ss(.3,1,I));/* 粉化时星线飞驰穿梭，标成形后收住 */const warp=still?0:Math.min(1.4,ib*1.3+wv*.8+mrp*.22+ss(.05,.5,e)*.5);flow+=dt*(.012+warp*.5);
 const tl=(1-ss(0,.25,e))*gs,cw=mob?1.45*asp:1.25,ML=scene==2?TT(mx*.22/asp,-my*.16,cw,0,1-2*((box.con[0]-y)/vh+(mob?.36:.52))):TT(mx*.24/asp*tl,-my*.18*tl,W*z,cx,cy);
 if(scene==0&&e<.21)spiral(ML);const bx_=mob?0:.236*asp,by=mob?-.2:-.86,sc=mob?.66:1,wide=mob?1:cl(asp/1.5,.7,1),sway=Math.sin(time*.35)*.22+mx/asp*.35+yaw;const RM=i=>RT(BOT[i].a+sway,BOT[i].s*sc*wide,bx_,by+(near<1&&scene==1?-(1-near)*.6:0));
 const MA=pair==0?(scene==1?TT(0,0,W*1.6,0,0):ML):RM(pair-1),MB=pair==4?ML:RM(pair);
